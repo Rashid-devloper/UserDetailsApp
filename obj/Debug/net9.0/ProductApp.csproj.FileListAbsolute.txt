@@ -1,0 +1,14 @@
+D:\learing-csharp\ProductApp\bin\Debug\net9.0\ProductApp.exe
+D:\learing-csharp\ProductApp\bin\Debug\net9.0\ProductApp.deps.json
+D:\learing-csharp\ProductApp\bin\Debug\net9.0\ProductApp.runtimeconfig.json
+D:\learing-csharp\ProductApp\bin\Debug\net9.0\ProductApp.dll
+D:\learing-csharp\ProductApp\bin\Debug\net9.0\ProductApp.pdb
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\ProductApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\ProductApp.AssemblyInfoInputs.cache
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\ProductApp.AssemblyInfo.cs
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\ProductApp.csproj.CoreCompileInputs.cache
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\ProductApp.dll
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\refint\ProductApp.dll
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\ProductApp.pdb
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\ProductApp.genruntimeconfig.cache
+D:\learing-csharp\ProductApp\obj\Debug\net9.0\ref\ProductApp.dll
